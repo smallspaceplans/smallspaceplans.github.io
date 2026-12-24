@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smallspaceplans.github.io/sitemap.xml
